@@ -2,13 +2,13 @@
   "name": "fork",
   "version": "1.0.0",
   "description": "gaming",
-  "homepage": "https://github.com/gitduck1/undercooked-beef#readme",
+  "homepage": "https://github.com/maxthorson/fork#readme",
   "bugs": {
-    "url": "https://github.com/gitduck1/undercooked-beef/issues"
+    "url": "https://github.com/maxthorson/fork/issues"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/gitduck1/undercooked-beef.git"
+    "url": "git+https://github.com/maxthorson/fork.git"
   },
   "license": "ISC",
   "author": "",
